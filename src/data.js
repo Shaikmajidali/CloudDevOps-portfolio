@@ -1,5 +1,5 @@
 export const RESUME_URL='' // put resume.pdf in public/ and set '/resume.pdf'
-export const PHOTO_URL='/photo.jpg' // file in public/
+export const PHOTO_URL=import.meta.env.BASE_URL+'photo.jpg' // file in public/
 export const links={gh:'https://github.com/Shaikmajidali',li:'https://www.linkedin.com/in/shaik-majid-ali-56984230b',full:'https://shaikmajidali.github.io/portfolio/',mail:'shaikmajidalii@gmail.com'}
 const vault='https://github.com/Shaikmajidali/AWS_projects/tree/main/CloudVault'
 export const skills={'Programming':'Python, Linux / Bash','Version control':'Git, GitHub','Data formats':'YAML, JSON','Compute':'EC2, EBS, Auto Scaling Groups, Launch Templates, Application Load Balancer, Target Groups, Scaling Policies, High Availability','Storage and databases':'S3, RDS, DynamoDB','Networking and security':'VPC, IAM','Monitoring':'CloudWatch Metrics, CPU Monitoring, Memory Monitoring, Alarms, EC2 Status Checks, CloudWatch Logs','Serverless and messaging':'Lambda, SNS, SQS','Infrastructure as code':'CloudFormation','Containers':'Docker, ECR, ECS'}
